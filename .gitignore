@@ -1,0 +1,11 @@
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Local plugin installs
+node_modules/
+
+# Personal note data never lives here, but keep it out if it ever does
+notes.json

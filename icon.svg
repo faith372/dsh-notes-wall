@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Notes Wall">
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#F4C430" opacity="0.14"/>
+  <g transform="rotate(-4 32 34)">
+    <path d="M15 13h26l10 10v26a4 4 0 0 1-4 4H15a4 4 0 0 1-4-4V17a4 4 0 0 1 4-4z" fill="#FFD873" stroke="#D9A521" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M41 13l10 10h-10z" fill="#EFBF49" stroke="#D9A521" stroke-width="2.5" stroke-linejoin="round"/>
+    <g stroke="#8A6410" stroke-width="3" stroke-linecap="round" opacity="0.7">
+      <path d="M19 30h18"/>
+      <path d="M19 39h20"/>
+      <path d="M19 48h12"/>
+    </g>
+  </g>
+</svg>
